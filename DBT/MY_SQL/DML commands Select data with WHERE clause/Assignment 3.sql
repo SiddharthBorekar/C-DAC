@@ -42,3 +42,4 @@ select * from course_modules where courseId = 1;
 
 -- 15.	Display all course_batches who’s sitting capacity is 80. 
 select * from course_batches where capacity = 80;
+
